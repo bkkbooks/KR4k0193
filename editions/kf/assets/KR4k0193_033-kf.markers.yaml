@@ -2860,10 +2860,11 @@ markers:
   - {type: line-break, offset: 7206, content: '', id: ''}
   - {type: 'tls:seg', offset: 7206, content: '', id: KR4k0193_kf_033-p.1s.0}
   - {type: punctuation, offset: 7206, content: (, id: ''}
+  - {type: voice, offset: 7206, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 7207, content: ), id: ''}
   - {type: line-break, offset: 7207, content: '', id: ''}
   - {type: page-break, offset: 7207, content: '', id: ''}
   - {type: line-break, offset: 7207, content: '', id: ''}
   - {type: paragraph-break, offset: 7207, content: '', id: KR4k0193_kf_033-p.1_end, role: close}
   back: []
-hash: sha256:9e2291305b74518040c282a721221752bb3fc438701ca9e72a9f4ba1c7f76a1f
+hash: sha256:79357f95c3d6f530820e40dfee004f13dfe39b12365dd67dded15c8e41f15164
